@@ -384,6 +384,9 @@ torsten.rupp@gmx.net
 
 # Road map
 
-| Date          | Release |
+Planned and done release:
+
+| Date          | Release       |
 | ------------- | ------------- |
 | July 2023     | 0.22h         |
+| 2023-04-16    | 0.22g         |
