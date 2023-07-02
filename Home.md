@@ -381,3 +381,9 @@ which can be found here:
 Send an email to Torsten Rupp (author of BAR):
 
 torsten.rupp@gmx.net
+
+# Road map
+
+| Date          | Release |
+| ------------- | ------------- |
+| July 2023     | 0.22h         |
