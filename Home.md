@@ -105,9 +105,7 @@ system. You can download them from
 If there is no binary package available for your system, you
 can compile bar by yourself.
 
-1) 
-
-Install the following development packages (or newer versions):
+1) Install the following development packages (or newer versions):
 
 * gcc
 * gcc-c++
@@ -120,9 +118,7 @@ Install the following development packages (or newer versions):
 * tclsh (tcl package)
 * epm
 
-2)
-
-Download the additional packages with supplied script
+2) Download the additional packages with supplied script
 'download-third-party-packages.sh' (wget, svn, patch,unzip, xz
 utilities are required):
 
@@ -131,9 +127,7 @@ utilities are required):
 Note: bar configure will build the additional packages into a temporary
       directory and link the libraries statically.
 
-3)
-
-Then compile and install BAR with:
+3) Then compile and install BAR with:
 
 `./configure`
 `make`
